@@ -31,7 +31,9 @@
     ],
     "group:automation": [
       "cron",
-      "gateway"
+      "gateway",
+      "monica_employee_intake",
+      "monica_employee_document_intake"
     ],
     "group:messaging": [
       "message"
@@ -44,6 +46,8 @@
       "canvas",
       "nodes",
       "cron",
+      "monica_employee_intake",
+      "monica_employee_document_intake",
       "message",
       "gateway",
       "agents_list",
@@ -63,6 +67,8 @@
       "canvas",
       "nodes",
       "cron",
+      "monica_employee_intake",
+      "monica_employee_document_intake",
       "message",
       "gateway",
       "agents_list",
@@ -82,6 +88,8 @@
       "canvas",
       "nodes",
       "cron",
+      "monica_employee_intake",
+      "monica_employee_document_intake",
       "message",
       "gateway",
       "agents_list",
